@@ -2,7 +2,7 @@
 //! traces au painter (aucune image embarquee, aucun logo officiel).
 use super::*;
 
-pub const COFFEE_PAGE: &str = "https://ko-fi.com/autogamesoftwaresave";
+pub const COFFEE_PAGE: &str = "https://ko-fi.com/catconsult";
 
 // ------------------------------------------------------------------ pictogrammes (painter)
 
