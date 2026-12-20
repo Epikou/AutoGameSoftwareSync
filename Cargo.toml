@@ -1,6 +1,6 @@
 [package]
 name = "autogamesoftwaresync"
-version = "2.0.3"
+version = "2.0.4"
 edition = "2021"
 description = "AutoGameSoftwareSync : synchronisation de sauvegardes et reglages de jeux et de logiciels entre PC via un dossier partage (NAS, Google Drive, Dropbox, etc.)"
 

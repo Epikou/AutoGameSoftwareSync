@@ -322,5 +322,5 @@ fn coffre_absent_jamais_recree_par_la_surveillance() {
 
 #[test]
 fn version_2_0_1() {
-    assert_eq!(env!("CARGO_PKG_VERSION"), "2.0.3");
+    assert_eq!(env!("CARGO_PKG_VERSION"), "2.0.4");
 }
