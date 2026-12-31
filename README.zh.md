@@ -86,6 +86,14 @@
 
 ## 使用方法
 
+在 Windows 上也可以用 winget 安装，然后在新的终端中输入 `agss` 启动：
+
+```powershell
+winget install Epikou.AutoGameSoftwareSync
+```
+
+或者手动安装：
+
 1. 从 [Releases](https://github.com/Epikou/AutoGameSoftwareSync/releases/latest) 页面下载压缩包，解压后把 `AutoGameSoftwareSync.exe` 放到一个固定的文件夹（例如 `C:\Tools\AutoGameSoftwareSync`）。
 2. 运行它。首次启动会引导你完成 6 个步骤：语言、你的保险库、此设备、扫描电脑、其他内容和首次复制。
 3. 在其他设备上用同样的方式安装，并选择**同一个保险库**：你的项目会被找到并恢复。

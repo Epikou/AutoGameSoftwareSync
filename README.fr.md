@@ -86,6 +86,14 @@ Choisis ton ancien appareil, vérifie, récupère. Fonctionne avec un autre nom 
 
 ## Utilisation
 
+Sous Windows, tu peux aussi l'installer avec winget, puis le lancer en tapant `agss` dans un nouveau terminal :
+
+```powershell
+winget install Epikou.AutoGameSoftwareSync
+```
+
+Ou l'installer à la main :
+
 1. Télécharge l'archive depuis la page [Releases](https://github.com/Epikou/AutoGameSoftwareSync/releases/latest), décompresse-la et place `AutoGameSoftwareSync.exe` dans un dossier permanent (par exemple `C:\Tools\AutoGameSoftwareSync`).
 2. Lance-le. Le premier lancement te guide en 6 étapes : la langue, ton coffre, cet appareil, le scan de ton PC, autre chose, et la première copie.
 3. Sur tes autres appareils, installe-le de la même façon et choisis le **même coffre** : tes éléments sont retrouvés et remis.

@@ -86,6 +86,14 @@ Pick your old device, check, recover. Works across user names and from Windows t
 
 ## How to use
 
+On Windows you can also install it with winget, then start it by typing `agss` in a new terminal:
+
+```powershell
+winget install Epikou.AutoGameSoftwareSync
+```
+
+Or install it by hand:
+
 1. Download the archive from the [Releases](https://github.com/Epikou/AutoGameSoftwareSync/releases/latest) page, unzip it and put `AutoGameSoftwareSync.exe` in a permanent folder (for example `C:\Tools\AutoGameSoftwareSync`).
 2. Run it. The first launch guides you in 6 steps: language, your vault, this device, a scan of your PC, anything else, and the first copy.
 3. On your other devices, install it the same way and pick the **same vault**: your items are found and brought back.

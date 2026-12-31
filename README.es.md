@@ -86,6 +86,14 @@ Elige tu dispositivo anterior, comprueba, recupera. Funciona con otro nombre de 
 
 ## Uso
 
+En Windows también puedes instalarlo con winget y luego ejecutarlo escribiendo `agss` en una terminal nueva:
+
+```powershell
+winget install Epikou.AutoGameSoftwareSync
+```
+
+O instalarlo a mano:
+
 1. Descarga el archivo desde la página de [Releases](https://github.com/Epikou/AutoGameSoftwareSync/releases/latest), descomprímelo y coloca `AutoGameSoftwareSync.exe` en una carpeta permanente (por ejemplo `C:\Tools\AutoGameSoftwareSync`).
 2. Ejecútalo. El primer inicio te guía en 6 pasos: idioma, tu cofre, este dispositivo, el análisis de tu PC, algo más y la primera copia.
 3. En tus otros dispositivos, instálalo igual y elige el **mismo cofre**: tus elementos se encuentran y se recuperan.
